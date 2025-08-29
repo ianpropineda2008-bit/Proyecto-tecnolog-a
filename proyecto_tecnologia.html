@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avances Tecnológicos y Descubrimientos que Cambian el Mundo</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Un gris azulado suave */
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 1.5rem;
+        }
+        .section-title {
+            position: relative;
+            padding-bottom: 0.75rem;
+            margin-bottom: 2rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 80px;
+            height: 4px;
+            background-color: #4f46e5; /* Índigo */
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="container bg-white shadow-lg rounded-2xl my-8">
+        <!-- Encabezado / Introducción -->
+        <header class="text-center py-10 px-4">
+            <h1 class="text-5xl font-extrabold text-gray-900 leading-tight mb-4">
+                El Futuro Ya Está Aquí: <br class="sm:hidden"> Avances Tecnológicos y Descubrimientos que Cambian el Mundo
+            </h1>
+            <p class="text-xl text-gray-600 mb-8">
+                Un viaje a través de las innovaciones que están redefiniendo nuestro presente y futuro.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="#introduccion" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-full transition duration-300 ease-in-out transform hover:scale-105 shadow-md">
+                    Comenzar
+                </a>
+                <a href="#impacto" class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-3 px-6 rounded-full transition duration-300 ease-in-out transform hover:scale-105 shadow-md">
+                    Impacto Social
+                </a>
+            </div>
+        </header>
+
+        <main class="py-10 px-4">
+            <!-- Sección 1: Introducción -->
+            <section id="introduccion" class="mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-8 section-title">1. Introducción</h2>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-2xl font-semibold text-indigo-700 mb-3">Avance Tecnológico y Descubrimiento Científico</h3>
+                        <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+                            Los avances tecnológicos son herramientas y sistemas que resuelven problemas, mientras que los descubrimientos científicos revelan nuevos conocimientos sobre el universo. Ambos son pilares del progreso, transformando nuestra comprensión y capacidad de actuar en el mundo.
+                        </p>
+                    </div>
+                    <div>
+                        <img src="https://placehold.co/600x400/d1d5db/000000?text=Tecnologia+y+Ciencia" alt="Imagen de avance tecnológico y descubrimiento científico" class="rounded-xl shadow-lg w-full h-auto object-cover">
+                    </div>
+                </div>
+                <div class="mt-8 text-center bg-indigo-50 p-6 rounded-xl shadow-sm">
+                    <h3 class="text-2xl font-bold text-indigo-800 mb-3">Objetivo del Proyecto</h3>
+                    <p class="text-xl text-indigo-700">
+                        Informar sobre innovaciones recientes que están mejorando la vida humana, destacando su potencial y los desafíos asociados.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Sección 2: Categorías Principales -->
+            <section id="categorias" class="mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-8 section-title">2. Categorías Principales</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Categoría: Tecnología Médica -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                        <div class="flex items-center mb-4">
+                            <span class="text-4xl mr-3">🧬</span>
+                            <h3 class="text-2xl font-semibold text-indigo-700">Tecnología Médica</h3>
+                        </div>
+                        <ul class="list-disc list-inside text-lg text-gray-700 space-y-2">
+                            <li>**Impresión 3D de órganos:** Tejidos y órganos personalizados.</li>
+                            <li>**Cirugías robóticas:** Mayor precisión y recuperación rápida.</li>
+                            <li>**Vacunas de ARN mensajero:** Revolución en prevención de enfermedades.</li>
+                        </ul>
+                    </div>
+                    <!-- Categoría: Energía y Medioambiente -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                        <div class="flex items-center mb-4">
+                            <span class="text-4xl mr-3">🌍</span>
+                            <h3 class="text-2xl font-semibold text-indigo-700">Energía y Medioambiente</h3>
+                        </div>
+                        <ul class="list-disc list-inside text-lg text-gray-700 space-y-2">
+                            <li>**Energía solar avanzada:** Paneles más eficientes.</li>
+                            <li>**Baterías de larga duración:** Almacenamiento renovable clave.</li>
+                            <li>**Captura de carbono:** Lucha directa contra el cambio climático.</li>
+                        </ul>
+                    </div>
+                    <!-- Categoría: Inteligencia Artificial -->
+                    <div class="bg-gray-50 p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                        <div class="flex items-center mb-4">
+                            <span class="text-4xl mr-3">🤖</span>
+                            <h3 class="text-2xl font-semibold text-indigo-700">Inteligencia Artificial</h3>
+                        </div>
+                        <ul class="list-disc list-inside text-lg text-gray-700 space-y-2">
+                            <li>**Chatbots y asistentes:** Interacción natural con la tecnología.</li>
+                            <li>**Diagnóstico médico con IA:** Detección temprana y precisa.</li>
+                            <li>**Traducción en tiempo real:** Eliminación de barreras idiomáticas.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección 3: Descubrimientos Recientes -->
+            <section id="descubrimientos" class="mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-8 section-title">3. Descubrimientos Recientes</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Descubrimiento: Edición Genética CRISPR -->
+                    <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                        <h3 class="text-2xl font-semibold text-teal-700 mb-3">Edición Genética: CRISPR</h3>
+                        <img src="https://placehold.co/600x350/a7f3d0/000000?text=CRISPR" alt="Imagen de la tecnología CRISPR" class="rounded-lg mb-4 w-full h-auto object-cover">
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            CRISPR es una tecnología revolucionaria para modificar genes con precisión, actuando como "tijeras moleculares" para cortar y pegar ADN. Abre caminos para curar enfermedades genéticas y desarrollar cultivos.
+                        </p>
+                    </div>
+                    <!-- Descubrimiento: Nanotecnología -->
+                    <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+                        <h3 class="text-2xl font-semibold text-teal-700 mb-3">Nanotecnología: Nanobots Médicos</h3>
+                        <img src="https://placehold.co/600x350/6ee7b7/000000?text=Nanobots+Medicos" alt="Imagen de nanobots médicos" class="rounded-lg mb-4 w-full h-auto object-cover">
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            La nanotecnología manipula la materia a escala atómica. Los "nanobots médicos" son diminutas máquinas que podrían diagnosticar enfermedades, entregar fármacos y reparar tejidos a nivel microscópico, con un potencial inmenso.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección 4: Impacto en la Sociedad -->
+            <section id="impacto" class="mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-8 section-title">4. Impacto en la Sociedad</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Impacto Positivo -->
+                    <div class="bg-emerald-50 p-6 rounded-xl shadow-md border border-emerald-200 hover:shadow-lg transition-shadow duration-300">
+                        <h3 class="text-2xl font-semibold text-emerald-800 mb-3">Mejorando nuestras vidas</h3>
+                        <ul class="list-disc list-inside text-lg text-gray-700 space-y-2">
+                            <li>**Salud:** Mayor esperanza y calidad de vida.</li>
+                            <li>**Comunicación:** Conectividad global instantánea.</li>
+                            <li>**Sostenibilidad:** Soluciones energéticas limpias.</li>
+                            <li>**Conocimiento:** Acceso ilimitado a información.</li>
+                        </ul>
+                    </div>
+                    <!-- Riesgos y Desafíos -->
+                    <div class="bg-red-50 p-6 rounded-xl shadow-md border border-red-200 hover:shadow-lg transition-shadow duration-300">
+                        <h3 class="text-2xl font-semibold text-red-800 mb-3">Riesgos y desafíos</h3>
+                        <ul class="list-disc list-inside text-lg text-gray-700 space-y-2">
+                            <li>**Ética y Privacidad:** Uso de datos y manipulación genética.</li>
+                            <li>**Brecha Digital:** Aumento de la desigualdad.</li>
+                            <li>**Impacto en el Empleo:** Automatización que desplaza trabajos.</li>
+                            <li>**Ciberseguridad:** Nuevas vulnerabilidades.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección 5: Conclusión -->
+            <section id="conclusion" class="mb-16 text-center">
+                <h2 class="text-4xl font-bold text-gray-800 mb-8 section-title mx-auto w-fit">5. Conclusión</h2>
+                <div class="bg-indigo-100 p-8 rounded-2xl shadow-xl">
+                    <p class="text-xl text-gray-800 mb-6 leading-relaxed">
+                        Los avances tecnológicos y descubrimientos científicos nos prometen un futuro lleno de oportunidades. Es crucial reflexionar sobre cómo queremos dar forma a este futuro para que beneficie a toda la humanidad.
+                    </p>
+                    <p class="text-2xl font-semibold text-indigo-900 mb-6 leading-relaxed">
+                        ¿Qué descubrimiento te impactó más?
+                    </p>
+                    <p class="text-2xl font-semibold text-indigo-900 mb-8 leading-relaxed">
+                        ¿Cómo imaginas el mundo en 10 o 20 años?
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <!-- Pie de página -->
+       <footer class="text-center py-8 px-4 border-t border-gray-200 text-gray-500">
+    <p>Proyecto realizado por <strong> Ian Ricardo Sanchez Pineda </strong></p>
+</footer>
+    </div>
+</body>
+</html>
